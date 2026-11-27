@@ -1,0 +1,29 @@
+{
+  "_note": "示意输入：sentence_id 只能配合同一次 prepare 生成的 candidates.json 使用；不是正式案例答案。",
+  "assertions": [
+    {
+      "sentence_id": "s0001",
+      "subject": "RetrieverX", "subject_span": "RetrieverX", "subject_type": "method",
+      "predicate": "achieves",
+      "object": "91.2 F1", "object_type": "measurement",
+      "qualifiers": {"metric": "F1", "value": "91.2", "dataset": "SQuAD"},
+      "confidence": "high",
+      "limitations": "SQuAD only"
+    },
+    {
+      "sentence_id": "s0002",
+      "subject": "RetrieverX", "subject_span": "RetrieverX", "subject_type": "method",
+      "predicate": "outperforms",
+      "object": "BiEncoder", "object_span": "BiEncoder", "object_type": "method",
+      "qualifiers": {"metric": "F1", "value": "4.1"},
+      "confidence": "high"
+    },
+    {
+      "sentence_id": "s0001",
+      "subject": "RetrieverX", "subject_span": "RetrieverX",
+      "predicate": "achieves",
+      "object": "99.9 F1", "object_type": "measurement",
+      "qualifiers": {"metric": "F1", "value": "99.9"}
+    }
+  ]
+}
